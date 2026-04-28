@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-courtroom-bg text-courtroom-text;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    background: linear-gradient(to right, #9333ea, #ec4899);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  
+  .border-gradient {
+    border-image: linear-gradient(to right, #9333ea, #ec4899) 1;
+  }
+  
+  .glass {
+    @apply bg-courtroom-surface/80 backdrop-blur-lg border border-courtroom-border;
+  }
+}
